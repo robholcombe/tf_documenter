@@ -1,7 +1,7 @@
 # TF Documenter
 
 
-![Status: Abandoned](https://img.shields.io/badge/Status-Abendoned-red?labelColor=lightgrey&style=flat)
+![Status: Abandoned](https://img.shields.io/badge/Status-Abandoned-red?labelColor=lightgrey&style=flat)
 
 
 
